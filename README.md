@@ -1,5 +1,5 @@
 # F1_HUB
-A high-performance race strategy &amp; telemetry engine for F1 creators and data-driven fans.
+A high-performance race strategy and telemetry engine for F1 creators and data-driven fans.
 🛠️ Project Overview
 RacePulse Pro is a modular data engine built to bridge the gap between raw F1 telemetry and actionable race strategy. Designed for the "second screen" experience, it transforms live and historical data from the OpenF1 API into high-value strategic insights, including undercut threats, tire degradation modeling, and automated rivalry deltas.
 
